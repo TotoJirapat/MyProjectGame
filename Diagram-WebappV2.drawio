@@ -1,0 +1,1579 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.8">
+  <diagram name="Page-1" id="Rx8DRWTQ724cb8H9yJQg">
+    <mxGraphModel dx="2264" dy="902" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="510" width="510" x="130" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="พนักงาน" vertex="1">
+          <mxGeometry height="60" width="30" x="61.040000000000006" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="ผู้จัดการ" vertex="1">
+          <mxGeometry height="60" width="30" x="60.00000000000001" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="บันทึกรายการสินค้า" vertex="1">
+          <mxGeometry height="80" width="120" x="210" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="xQzHVcw3TM_LOp5AJiY1-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="90" y="160" as="sourcePoint" />
+            <mxPoint x="140" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="ยืนยันรายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="80" width="120" x="210" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="ยืนยันการชำระเงิน" vertex="1">
+          <mxGeometry height="80" width="120" x="340" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="พิมพ์ใบเสร็จ" vertex="1">
+          <mxGeometry height="80" width="120" x="460" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="สรุปและตรวจสอบสินค้าข้อมูลการขายสินค้า" vertex="1">
+          <mxGeometry height="80" width="120" x="220" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xQzHVcw3TM_LOp5AJiY1-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="269.66" y="170" as="sourcePoint" />
+            <mxPoint x="269.66" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-18" connectable="0" parent="xQzHVcw3TM_LOp5AJiY1-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=default;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0738" y="1" as="geometry">
+            <mxPoint x="-1" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="320" as="sourcePoint" />
+            <mxPoint x="410" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-20" connectable="0" parent="xQzHVcw3TM_LOp5AJiY1-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=default;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0738" y="1" as="geometry">
+            <mxPoint x="-1" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="496.090254674352" y="164.29971702849775" as="sourcePoint" />
+            <mxPoint x="460.00000000000017" y="204.31999999999994" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-22" connectable="0" parent="xQzHVcw3TM_LOp5AJiY1-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=default;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="&amp;lt;&amp;lt;extends&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;gt;&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0738" y="1" as="geometry">
+            <mxPoint x="5" y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-51" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;strokeColor=default;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;fillColor=default;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="ขั้นตอนการตรวจสอบข้อมูล Math Cafe" vertex="1">
+          <mxGeometry height="520" width="580" x="70" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-52" parent="xQzHVcw3TM_LOp5AJiY1-51" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;" value="" vertex="1">
+          <mxGeometry height="43" width="580" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-67" parent="xQzHVcw3TM_LOp5AJiY1-52" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;" value="ผู้จัดการ" vertex="1">
+          <mxGeometry height="43" width="290" as="geometry">
+            <mxRectangle height="43" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-53" parent="xQzHVcw3TM_LOp5AJiY1-52" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;" value="ระบบ" vertex="1">
+          <mxGeometry height="43" width="290" x="290" as="geometry">
+            <mxRectangle height="43" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-60" parent="xQzHVcw3TM_LOp5AJiY1-51" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;" value="" vertex="1">
+          <mxGeometry height="447" width="580" y="73" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-69" parent="xQzHVcw3TM_LOp5AJiY1-60" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;" vertex="1">
+          <mxGeometry height="447" width="290" as="geometry">
+            <mxRectangle height="447" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-61" parent="xQzHVcw3TM_LOp5AJiY1-60" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;" value="" vertex="1">
+          <mxGeometry height="447" width="290" x="290" as="geometry">
+            <mxRectangle height="447" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-108" parent="xQzHVcw3TM_LOp5AJiY1-60" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=default;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;" value="" vertex="1">
+          <mxGeometry height="447" x="580" as="geometry">
+            <mxRectangle height="447" width="NaN" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-70" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="220" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-71" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-70" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="235" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-72" parent="1" style="html=1;whiteSpace=wrap;aspect=fixed;shape=isoRectangle;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="ตรวจสอบข้อมูลสินค้า" vertex="1">
+          <mxGeometry height="90" width="150" x="160" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-90" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-88">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-74" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="คำนวณข้อมูลและยอดขายสินค้า" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-76" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="xQzHVcw3TM_LOp5AJiY1-74" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="784.5" as="sourcePoint" />
+            <mxPoint x="470" y="784.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-78" connectable="0" parent="xQzHVcw3TM_LOp5AJiY1-76" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;strokeColor=default;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="ใช่" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-92" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-88" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="เลือกข้อมูลการขายที่ต้องการ" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-115" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-103">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-91" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="แสดงข้อมูลการขายสินค้า" vertex="1">
+          <mxGeometry height="60" width="120" x="450" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-103" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="210" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-110" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ไม่" vertex="1">
+          <mxGeometry height="30" width="60" x="120" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-114" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-72" style="edgeStyle=elbowEdgeStyle;elbow=vertical;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=-0.009;exitY=0.526;exitDx=0;exitDy=0;exitPerimeter=0;" target="xQzHVcw3TM_LOp5AJiY1-103" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="937" />
+            </Array>
+            <mxPoint x="110" y="840" as="sourcePoint" />
+            <mxPoint x="160" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-116" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;strokeColor=default;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;fillColor=default;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="ขั้นตอนการรับรายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="1570" width="670" x="40" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-117" parent="xQzHVcw3TM_LOp5AJiY1-116" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;" value="" vertex="1">
+          <mxGeometry height="32" width="670" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-118" parent="xQzHVcw3TM_LOp5AJiY1-117" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;" value="พนักงาน" vertex="1">
+          <mxGeometry height="32" width="280" as="geometry">
+            <mxRectangle height="32" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-119" parent="xQzHVcw3TM_LOp5AJiY1-117" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;" value="ระบบ" vertex="1">
+          <mxGeometry height="32" width="390" x="280" as="geometry">
+            <mxRectangle height="32" width="390" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-121" parent="xQzHVcw3TM_LOp5AJiY1-116" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1508" width="670" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-122" parent="xQzHVcw3TM_LOp5AJiY1-121" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;" value="" vertex="1">
+          <mxGeometry height="1508" width="280" as="geometry">
+            <mxRectangle height="1508" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-123" parent="xQzHVcw3TM_LOp5AJiY1-121" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=default;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;" value="" vertex="1">
+          <mxGeometry height="1508" width="390" x="280" as="geometry">
+            <mxRectangle height="1508" width="390" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-136" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="190" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-137" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-136" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="205" y="1250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-144" parent="1" style="html=1;whiteSpace=wrap;aspect=fixed;shape=isoRectangle;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="สร้างรายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="79" width="131.67" x="138.33" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-151" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-145" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="xQzHVcw3TM_LOp5AJiY1-150">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-145" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="แสดงรายการสินค้า" vertex="1">
+          <mxGeometry height="30" width="120" x="450" y="1274.5" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-147" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-144" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=1.007;exitY=0.481;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="xQzHVcw3TM_LOp5AJiY1-145" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="1420" as="sourcePoint" />
+            <mxPoint x="430" y="1370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-148" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ใช่" vertex="1">
+          <mxGeometry height="30" width="60" x="240" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-219" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-149" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-216">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="50" y="1290" />
+              <mxPoint x="50" y="2665" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-149" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ไม่" vertex="1">
+          <mxGeometry height="30" width="60" x="78.33" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-150" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="เลือกรายการสินค้า" vertex="1">
+          <mxGeometry height="30" width="115.84" x="146.24" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-153" parent="1" style="html=1;whiteSpace=wrap;aspect=fixed;shape=isoRectangle;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="สินค้าเป็นเครื่องดื่มหรือไม่" vertex="1">
+          <mxGeometry height="90" width="150" x="430" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-154" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="ระดับความหวาน" vertex="1">
+          <mxGeometry height="25" width="131.67" x="160.00000000000003" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-155" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-150" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.002;entryY=0.472;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-153">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-156" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ใช่" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="1450" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-160" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.488;exitY=0.959;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="505.57" y="1513.69" />
+            </Array>
+            <mxPoint x="505.77000000000004" y="1480" as="sourcePoint" />
+            <mxPoint x="294.24000000000007" y="1516.19" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-161" parent="1" style="html=1;whiteSpace=wrap;aspect=fixed;shape=isoRectangle;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="เพิ่มทอปปิ้งหรือไม่" vertex="1">
+          <mxGeometry height="80" width="133.33" x="146.24" y="1550" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-165" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-162" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-164">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-162" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="เพิ่ม" vertex="1">
+          <mxGeometry height="30" width="60" x="250" y="1560" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-163" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ไม่เพิ่ม" vertex="1">
+          <mxGeometry height="30" width="60" x="160" y="1630" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-164" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="เพิ่มทอปปิ้ง" vertex="1">
+          <mxGeometry height="40" width="160" x="410" y="1560" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-174" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-166" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-173">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-166" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="ระบุจำนวนสินค้า" vertex="1">
+          <mxGeometry height="30" width="140" x="150" y="1670" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-167" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-161" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.495;exitY=0.95;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.445;entryY=0.104;entryDx=0;entryDy=0;entryPerimeter=0;" target="xQzHVcw3TM_LOp5AJiY1-166" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="1620" as="sourcePoint" />
+            <mxPoint x="430" y="1570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-168" edge="1" parent="1" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.987;exitY=0.515;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="631.67" y="1593.65" />
+            </Array>
+            <mxPoint x="579.7199999999999" y="1440.0000000000002" as="sourcePoint" />
+            <mxPoint x="291.67" y="1688.65" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-169" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ไม่" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-172" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-164" style="endArrow=none;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="1620" as="sourcePoint" />
+            <mxPoint x="490" y="1690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-173" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="บันทึกรายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="160" x="400" y="1730" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-175" parent="1" style="html=1;whiteSpace=wrap;aspect=fixed;shape=isoRectangle;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="เพิ่มรายการสินค้าหรือไม่" vertex="1">
+          <mxGeometry height="80" width="133.33" x="146.24" y="1780" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-179" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-176" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-145">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="1860" />
+              <mxPoint x="680" y="1290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-176" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="เพิ่ม" vertex="1">
+          <mxGeometry height="30" width="60" x="150" y="1860" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-183" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-177" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-180">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="1820" />
+              <mxPoint x="80" y="1965" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-177" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ไม่เพิ่ม" vertex="1">
+          <mxGeometry height="30" width="60" x="86.24000000000001" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-178" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-173" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1.003;entryY=0.503;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-175">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-180" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="คำนวณยอดรวมสินค้า" vertex="1">
+          <mxGeometry height="30" width="160" x="410" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-184" parent="1" style="html=1;whiteSpace=wrap;aspect=fixed;shape=isoRectangle;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="ยืนยันรายการสั่งซื้อหรือไม่" vertex="1">
+          <mxGeometry height="90" width="150" x="120" y="1990" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-185" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ใช่" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="2070" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-186" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ไม่" vertex="1">
+          <mxGeometry height="30" width="60" x="86.24" y="1990" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-187" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-180" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.994;entryY=0.494;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-184">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-188" parent="1" style="html=1;whiteSpace=wrap;aspect=fixed;shape=isoRectangle;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="เลือกวิธีชำระเงิน" vertex="1">
+          <mxGeometry height="70" width="116.67" x="136.67" y="2130" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-190" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="โอน" vertex="1">
+          <mxGeometry height="30" width="60" x="78.32999999999998" y="2140" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-192" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="จ่ายสด" vertex="1">
+          <mxGeometry height="30" width="60" x="146.24" y="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-194" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-184" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.492;exitY=0.956;exitDx=0;exitDy=0;entryX=0.507;entryY=0.042;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" target="xQzHVcw3TM_LOp5AJiY1-188" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="2170" as="sourcePoint" />
+            <mxPoint x="430" y="2120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-199" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-196" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-198">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-196" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="ระบุยอดเงินที่ได้รับ" vertex="1">
+          <mxGeometry height="30" width="160" x="119.57" y="2250" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-197" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-188" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.483;exitY=0.998;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.461;entryY=0.097;entryDx=0;entryDy=0;entryPerimeter=0;" target="xQzHVcw3TM_LOp5AJiY1-196" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="2170" as="sourcePoint" />
+            <mxPoint x="430" y="2120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-198" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="คำนวณเงินทอน" vertex="1">
+          <mxGeometry height="30" width="160" x="410" y="2250" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-200" parent="1" style="html=1;whiteSpace=wrap;aspect=fixed;shape=isoRectangle;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="ตรวจสอบการชำระเงิน" vertex="1">
+          <mxGeometry height="80" width="133.34" x="128.74" y="2310" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-201" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="บันทึกข้อมูลการขาย" vertex="1">
+          <mxGeometry height="30" width="160" x="400" y="2380" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-202" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-198" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1.003;entryY=0.488;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-200">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-204" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-188" style="edgeStyle=segmentEdgeStyle;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.048;exitY=0.503;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.493;entryY=0.056;entryDx=0;entryDy=0;entryPerimeter=0;" target="xQzHVcw3TM_LOp5AJiY1-200" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="2165" />
+              <mxPoint x="70" y="2290" />
+              <mxPoint x="195" y="2290" />
+            </Array>
+            <mxPoint x="380" y="2320" as="sourcePoint" />
+            <mxPoint x="430" y="2270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-205" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="สำเร็จ" vertex="1">
+          <mxGeometry height="30" width="60" x="202.07999999999998" y="2400" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-206" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ไม่สำเร็จ" vertex="1">
+          <mxGeometry height="30" width="60" x="68.74000000000001" y="2330" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-207" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-200" style="edgeStyle=segmentEdgeStyle;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.499;exitY=0.988;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="xQzHVcw3TM_LOp5AJiY1-201" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="2430" />
+              <mxPoint x="320" y="2430" />
+              <mxPoint x="320" y="2395" />
+            </Array>
+            <mxPoint x="380" y="2320" as="sourcePoint" />
+            <mxPoint x="430" y="2270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-208" parent="1" style="html=1;whiteSpace=wrap;aspect=fixed;shape=isoRectangle;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="พิมพ์ใบเสร็จหรือไม่" vertex="1">
+          <mxGeometry height="80" width="133.34" x="128.74" y="2470" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-209" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-201" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.995;entryY=0.469;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-208">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-210" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ใช่" vertex="1">
+          <mxGeometry height="30" width="60" x="190" y="2550" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-211" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="ไม่" vertex="1">
+          <mxGeometry height="30" width="60" x="59.56999999999999" y="2490" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-217" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-213" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="xQzHVcw3TM_LOp5AJiY1-216">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-213" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="พิมพ์ใบเสร็จ" vertex="1">
+          <mxGeometry height="30" width="160" x="420" y="2570" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-214" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-208" style="edgeStyle=segmentEdgeStyle;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.522;exitY=0.979;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="xQzHVcw3TM_LOp5AJiY1-213" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="198" y="2585" />
+            </Array>
+            <mxPoint x="380" y="2540" as="sourcePoint" />
+            <mxPoint x="430" y="2490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-215" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.smiley;strokeColor=default;align=center;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="540" y="2575" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-216" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="475" y="2640" as="geometry" />
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-220" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-184" style="endArrow=none;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;exitX=0.015;exitY=0.485;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="2100" as="sourcePoint" />
+            <mxPoint x="50" y="2034" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-221" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=0.003;entryY=0.527;entryDx=0;entryDy=0;entryPerimeter=0;" target="xQzHVcw3TM_LOp5AJiY1-200" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="2352" as="sourcePoint" />
+            <mxPoint x="430" y="2350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQzHVcw3TM_LOp5AJiY1-222" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=0.003;entryY=0.517;entryDx=0;entryDy=0;entryPerimeter=0;" target="xQzHVcw3TM_LOp5AJiY1-208" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="2511" as="sourcePoint" />
+            <mxPoint x="430" y="2430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-3" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="120" width="160" x="310" y="2870" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-7" parent="jY2qGpV_gABH6AS4SGX3-3" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="ระบบการขายสินค้า Math Cafe" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=4;fontSize=22;" value="Context diagram" vertex="1">
+          <mxGeometry height="30" width="200" x="291.67" y="2820" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;พนักงาน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="105" x="15" y="2900" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-15" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.167;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="2915" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;แอดมิน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="90" x="730" y="2900" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-11" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.013;entryY=0.167;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-12" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-16" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;รายการสั่งซื้อ และ ชำระเงิน&lt;/font&gt;" vertex="1">
+          <mxGeometry width="182.72" x="121.55" y="2900" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;รายการสินค้า และ สถานะการชำระเงิน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="157.09" x="134.35999999999999" y="2960" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;คำขอข้อมูลการขายสินค้า&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="510" y="2885" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;ข้อมูลการขายสินค้า&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="530" y="2950" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 21px;&quot;&gt;0 DFD&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="330" y="3200" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-24" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="295" y="3260" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-25" parent="jY2qGpV_gABH6AS4SGX3-24" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="รายการสั่งซื้อสินค้า" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;พนักงาน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="105" x="33.33" y="3290" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D1" vertex="1">
+          <mxGeometry height="30" width="30" x="580" y="3280" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-34" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-33" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="3330" as="sourcePoint" />
+            <mxPoint x="700" y="3310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D2" vertex="1">
+          <mxGeometry height="30" width="30" x="580" y="3349.43" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-40" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-39" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="3399.43" as="sourcePoint" />
+            <mxPoint x="700" y="3379.43" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-41" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-39" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="3399.43" as="sourcePoint" />
+            <mxPoint x="700" y="3349.43" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสินค้า" vertex="1">
+          <mxGeometry height="30" width="70" x="620" y="3280" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-61" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="70" x="610" y="3349.43" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-46" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="3280" as="sourcePoint" />
+            <mxPoint x="700" y="3280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-50" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.002;entryY=0.046;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-52" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-53" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=-0.008;entryY=0.174;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-55" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="70" x="177.89999999999998" y="3280" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสินค้า" vertex="1">
+          <mxGeometry height="30" width="70" x="180" y="3340" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-59" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;2&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="290" y="3510" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-60" parent="jY2qGpV_gABH6AS4SGX3-59" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="การชำระเงิน" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-62" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.002;entryY=0.193;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-63" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.138;entryY=1.011;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ยืนยันชำระเงิน" vertex="1">
+          <mxGeometry height="30" width="110" x="149.16" y="3530" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-66" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="สถานะการชำระเงิน" vertex="1">
+          <mxGeometry height="30" width="100" x="140" y="3610" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D3" vertex="1">
+          <mxGeometry height="30" width="30" x="570" y="3590" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-70" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-69" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="590" y="3640" as="sourcePoint" />
+            <mxPoint x="720" y="3620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-71" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-69" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="590" y="3640" as="sourcePoint" />
+            <mxPoint x="720" y="3590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ข้อมูลการขายสินค้า" vertex="1">
+          <mxGeometry height="30" width="110" x="600" y="3590" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-77" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-78" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;3&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="565" y="3690" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-79" parent="jY2qGpV_gABH6AS4SGX3-78" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="จัดการข้อมูลการขายสินค้า" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;แอดมิน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="90" x="290" y="3720" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-81" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.005;entryY=0.172;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-79">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-82" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-80">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-83" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;คำขอข้อมูลการขายสินค้า&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="380" y="3700" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-84" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;ข้อมูลการขายสินค้า&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="400" y="3770" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-85" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.561;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-78">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-86" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 21px;&quot;&gt;1 DFD&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="320" y="3860" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-87" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="295" y="3920" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-88" parent="jY2qGpV_gABH6AS4SGX3-87" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="รายการสั่งซื้อสินค้า" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-89" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D1" vertex="1">
+          <mxGeometry height="30" width="30" x="580" y="3929.9" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-90" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-89" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="3979.9" as="sourcePoint" />
+            <mxPoint x="700" y="3959.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-91" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D2" vertex="1">
+          <mxGeometry height="30" width="30" x="580" y="3999.3300000000004" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-92" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-91" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="4049.3300000000004" as="sourcePoint" />
+            <mxPoint x="700" y="4029.3300000000004" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-93" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-91" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="4049.3300000000004" as="sourcePoint" />
+            <mxPoint x="700" y="3999.3300000000004" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-94" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสินค้า" vertex="1">
+          <mxGeometry height="30" width="70" x="620" y="3929.9" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-95" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="70" x="610" y="3999.3300000000004" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-96" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="3929.9" as="sourcePoint" />
+            <mxPoint x="700" y="3929.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-98" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.99;entryY=0.21;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-87">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-99" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=-0.042;entryY=0.63;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-101" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-100" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-88">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-100" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;พนักงาน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="49.9" width="95.84" x="44.16" y="3959.9" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-103" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-100">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-104" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="70" x="180" y="3940" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-105" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสินค้า" vertex="1">
+          <mxGeometry height="30" width="70" x="177.91000000000003" y="3999.33" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-124" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-106" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-118">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-106" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="1.1" vertex="1">
+          <mxGeometry height="120" width="160" x="295" y="4100" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-107" parent="jY2qGpV_gABH6AS4SGX3-106" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="แสดงรายการสินค้า" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-110" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;1.2&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="206.24" y="4270" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-111" parent="jY2qGpV_gABH6AS4SGX3-110" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="บันทึกรายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-132" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-114" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-117">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-114" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;1.3&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="580" y="4270" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-115" parent="jY2qGpV_gABH6AS4SGX3-114" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="คำนวณราคาสินค้า" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-116" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;1.4&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="380" y="4430" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-135" edge="1" parent="jY2qGpV_gABH6AS4SGX3-116" source="jY2qGpV_gABH6AS4SGX3-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-110" y="74.56521739130494" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-117" parent="jY2qGpV_gABH6AS4SGX3-116" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="ยืนยันการสั่งซื้อ" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-125" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-118" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-110">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-118" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;พนักงาน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="49.9" width="95.84" x="86.24000000000001" y="4135.05" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-123" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-119" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-107">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-119" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D1" vertex="1">
+          <mxGeometry height="30" width="30" x="580" y="4135.05" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-120" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-119" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="4185.05" as="sourcePoint" />
+            <mxPoint x="700" y="4165.05" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-121" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสินค้า" vertex="1">
+          <mxGeometry height="30" width="70" x="620" y="4135.05" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-122" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="4135.05" as="sourcePoint" />
+            <mxPoint x="700" y="4135.05" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-126" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D2" vertex="1">
+          <mxGeometry height="30" width="30" x="155" y="4490" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-127" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-126" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="175" y="4540" as="sourcePoint" />
+            <mxPoint x="275" y="4520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-128" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-126" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="175" y="4540" as="sourcePoint" />
+            <mxPoint x="275" y="4490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-129" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="70" x="185" y="4490" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-130" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-111" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-115">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-134" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-154" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.505;entryY=0.048;entryDx=0;entryDy=0;entryPerimeter=0;" target="xQzHVcw3TM_LOp5AJiY1-161">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-136" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 21px;&quot;&gt;1 DFD ต่อ&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="360" y="4630" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-137" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;พนักงาน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="105" x="119.57" y="4760" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-138" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;2&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="340" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-139" parent="jY2qGpV_gABH6AS4SGX3-138" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="การชำระเงิน" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-140" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D2" vertex="1">
+          <mxGeometry height="30" width="30" x="605" y="4730" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-141" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-140" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="625" y="4780" as="sourcePoint" />
+            <mxPoint x="725" y="4760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-142" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-140" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="625" y="4780" as="sourcePoint" />
+            <mxPoint x="725" y="4730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-143" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="70" x="635" y="4730" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-144" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D3" vertex="1">
+          <mxGeometry height="30" width="30" x="605" y="4800" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-145" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-144" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="625" y="4850" as="sourcePoint" />
+            <mxPoint x="755" y="4830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-146" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-144" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="625" y="4850" as="sourcePoint" />
+            <mxPoint x="755" y="4800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-147" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ข้อมูลการขายสินค้า" vertex="1">
+          <mxGeometry height="30" width="110" x="635" y="4800" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-150" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-140" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.008;entryY=0.213;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-138">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-151" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.027;entryY=0.592;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-144">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-152" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-137" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.009;entryY=0.283;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-139">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-153" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1.014;entryY=0.943;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-137">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-154" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ยืนยันชำระเงิน" vertex="1">
+          <mxGeometry height="30" width="110" x="230" y="4750" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-155" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="สถานะการชำระเงิน" vertex="1">
+          <mxGeometry height="20" width="100" x="230" y="4820" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-156" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;2.2&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="350" y="5140" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-157" parent="jY2qGpV_gABH6AS4SGX3-156" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="ตรวจสอบการชำระเงิน" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-171" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-158" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-156">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-158" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;2.1&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="350" y="4940" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-159" parent="jY2qGpV_gABH6AS4SGX3-158" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="เลือกวิธีชำระเงิน" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-170" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-160" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-159">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-160" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D2" vertex="1">
+          <mxGeometry height="30" width="30" x="620" y="4980" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-161" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-160" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="5030" as="sourcePoint" />
+            <mxPoint x="740" y="5010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-162" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-160" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="5030" as="sourcePoint" />
+            <mxPoint x="740" y="4980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-163" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="70" x="650" y="4980" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-164" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D3" vertex="1">
+          <mxGeometry height="30" width="30" x="620" y="5185.35" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-165" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="650" y="5214.64" as="sourcePoint" />
+            <mxPoint x="770" y="5214.64" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-166" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="650" y="5184.64" as="sourcePoint" />
+            <mxPoint x="770" y="5184.64" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-167" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ข้อมูลการขายสินค้า" vertex="1">
+          <mxGeometry height="30" width="110" x="650" y="5184.64" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-168" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;พนักงาน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="105" x="119.57" y="4980" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-172" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-168" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.006;entryY=0.456;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-159">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-173" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-157" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.395;entryY=1.04;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-168">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-175" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-157" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-164">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-176" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ยืนยันชำระเงิน" vertex="1">
+          <mxGeometry height="30" width="110" x="231.24" y="4985" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-177" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="สถานะการชำระเงิน" vertex="1">
+          <mxGeometry height="20" width="100" x="210" y="5190.35" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-178" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ยืนยันชำระเงิน" vertex="1">
+          <mxGeometry height="30" width="110" x="420" y="5090" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-179" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสินค้า" vertex="1">
+          <mxGeometry height="30" width="70" x="210" y="4135.05" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-180" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="70" x="137.07" y="4300" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-181" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="70" x="440" y="4320" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-182" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="30" width="70" x="580" y="4475" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-183" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;3&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="160" x="330" y="5390" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-184" parent="jY2qGpV_gABH6AS4SGX3-183" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="จัดการข้อมูลการขายสินค้า" vertex="1">
+          <mxGeometry height="90" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-185" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="D3" vertex="1">
+          <mxGeometry height="30" width="30" x="605" y="5435.21" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-186" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="635" y="5464.5" as="sourcePoint" />
+            <mxPoint x="755" y="5464.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-187" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="635" y="5434.5" as="sourcePoint" />
+            <mxPoint x="755" y="5434.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-188" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ข้อมูลการขายสินค้า" vertex="1">
+          <mxGeometry height="30" width="110" x="635" y="5434.5" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-189" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-185" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.987;entryY=0.329;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-184">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-190" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;แอดมิน&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="90" x="70" y="5419.5" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-191" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-190" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.008;entryY=0.17;entryDx=0;entryDy=0;entryPerimeter=0;" target="jY2qGpV_gABH6AS4SGX3-184">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-192" edge="1" parent="1" source="jY2qGpV_gABH6AS4SGX3-184" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="jY2qGpV_gABH6AS4SGX3-190">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jY2qGpV_gABH6AS4SGX3-193" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=9;" value="&lt;font&gt;คำขอข้อมูลการขายสินค้า&lt;/font&gt;" vertex="1">
+          <mxGeometry height="19.5" width="183.76" x="146.24" y="5410" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="แอดมินและพนักงาน" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="5800" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;รายการสินค้า&lt;/span&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="5800" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-10" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-5" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="L13B8iMQt53-_wwcWVAB-83" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="300" y="5920" as="sourcePoint" />
+            <mxPoint x="300" y="5830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-11" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-83" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="L13B8iMQt53-_wwcWVAB-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="450" y="5830" as="sourcePoint" />
+            <mxPoint x="350" y="5870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="M" vertex="1">
+          <mxGeometry height="30" width="60" x="224.57" y="5800" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="N" vertex="1">
+          <mxGeometry height="30" width="60" x="455" y="5787.5" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ชื่อแอดมิน" vertex="1">
+          <mxGeometry height="65" width="110" x="140.41" y="5660" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;&lt;b&gt;รหัสแอดมิน&lt;/b&gt;&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="107.92" x="22.08" y="5660" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;dashed=1;" value="เวลาเข้าใช้ระบบ" vertex="1">
+          <mxGeometry height="70" width="110" x="262.08" y="5660" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-20" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-5" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="L13B8iMQt53-_wwcWVAB-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="290" y="5930" as="sourcePoint" />
+            <mxPoint x="340" y="5880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-21" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-5" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="L13B8iMQt53-_wwcWVAB-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="5790" as="sourcePoint" />
+            <mxPoint x="144" y="5710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-22" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-5" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" target="L13B8iMQt53-_wwcWVAB-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="416" y="5900" as="sourcePoint" />
+            <mxPoint x="340" y="5820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-25" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-84" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="L13B8iMQt53-_wwcWVAB-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="177.85142857142853" y="5920" as="sourcePoint" />
+            <mxPoint x="221" y="5860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-26" parent="1" style="shape=ext;margin=3;double=1;whiteSpace=wrap;html=1;align=center;" value="ข้อมูลการขายสินค้า" vertex="1">
+          <mxGeometry height="50" width="153.76" x="97.47999999999999" y="6060" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-27" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;&lt;b&gt;รหัสการขายสินค้า&lt;/b&gt;&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="107.92" x="295" y="5990" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-28" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;รหัสสินค้า&lt;/u&gt;" vertex="1">
+          <mxGeometry height="65" width="110" x="295" y="6060" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-29" parent="1" style="ellipse;whiteSpace=wrap;html=1;dashed=1;" value="ยอดขาย" vertex="1">
+          <mxGeometry height="70" width="110" x="291.67" y="6140" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-30" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-26" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-27" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="6220" as="sourcePoint" />
+            <mxPoint x="427" y="6150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-31" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-26" style="endArrow=none;html=1;rounded=0;exitX=0.936;exitY=1.033;exitDx=0;exitDy=0;exitPerimeter=0;" target="L13B8iMQt53-_wwcWVAB-29" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="6133" as="sourcePoint" />
+            <mxPoint x="332" y="6110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-32" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-26" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="6133" as="sourcePoint" />
+            <mxPoint x="332" y="6110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-33" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-26" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-84" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="6070" as="sourcePoint" />
+            <mxPoint x="175.53499999999997" y="6010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="M" vertex="1">
+          <mxGeometry height="30" width="60" x="122.08000000000001" y="5860" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="N" vertex="1">
+          <mxGeometry height="30" width="60" x="117.89999999999998" y="6020" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-36" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;&lt;b&gt;รหัสสินค้า&lt;/b&gt;&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="107.92" x="432.08000000000004" y="5682.5" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-37" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ราคาสินค้า" vertex="1">
+          <mxGeometry height="65" width="110" x="550" y="5677.5" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-38" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ชื่อสินค้า" vertex="1">
+          <mxGeometry height="65" width="110" x="670" y="5682.5" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-39" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-6" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-36" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="490" y="5820" as="sourcePoint" />
+            <mxPoint x="597" y="5750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-40" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-6" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-37" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="657" y="5819" as="sourcePoint" />
+            <mxPoint x="620" y="5760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-41" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-6" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-38" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="690" y="5818" as="sourcePoint" />
+            <mxPoint x="712" y="5760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="พนักงาน" vertex="1">
+          <mxGeometry height="60" width="120" x="585" y="6000" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-60" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-6" style="endArrow=none;html=1;rounded=0;entryX=0.51;entryY=0.066;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="580" y="5860" as="sourcePoint" />
+            <mxPoint x="560.6" y="5861.9800000000005" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="M" vertex="1">
+          <mxGeometry height="30" width="60" x="620" y="5830" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-63" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;&lt;b&gt;รหัสพนักงาน&lt;/b&gt;&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="107.92" x="602.0799999999999" y="6117.5" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-64" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ชื่อพนักงาน" vertex="1">
+          <mxGeometry height="65" width="110" x="480" y="6110" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-65" parent="1" style="ellipse;whiteSpace=wrap;html=1;dashed=1;" value="เวลาทำงาน" vertex="1">
+          <mxGeometry height="70" width="110" x="715" y="6112.5" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-66" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-56" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-64" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="555" y="6090" as="sourcePoint" />
+            <mxPoint x="576" y="6136" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-67" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-56" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-63" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="635" y="6090" as="sourcePoint" />
+            <mxPoint x="656" y="6136" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-68" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-56" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-65" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="705" y="6080" as="sourcePoint" />
+            <mxPoint x="726" y="6126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-70" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="60" width="120" x="1050" y="6010" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-71" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-56" style="endArrow=none;html=1;rounded=0;entryX=0.304;entryY=1.013;entryDx=0;entryDy=0;entryPerimeter=0;" target="L5BwJsJd-oZ3AW93EPRD-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="950" y="6309" as="sourcePoint" />
+            <mxPoint x="795.6999999999998" y="5864.48" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-72" edge="1" parent="1" source="L5BwJsJd-oZ3AW93EPRD-10" style="endArrow=none;html=1;rounded=0;exitX=0.659;exitY=0.975;exitDx=0;exitDy=0;exitPerimeter=0;" target="L13B8iMQt53-_wwcWVAB-70" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="935.8000000000002" y="5862.5" as="sourcePoint" />
+            <mxPoint x="1058" y="6260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="M" vertex="1">
+          <mxGeometry height="30" width="60" x="1080" y="5975" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-75" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;&lt;b&gt;รหัสคำสั่งซื้อ&lt;/b&gt;&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="107.92" x="880" y="6125" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-76" parent="1" style="ellipse;whiteSpace=wrap;html=1;dashed=1;" value="ยอดรวม" vertex="1">
+          <mxGeometry height="70" width="110" x="1000" y="6125" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-77" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ช่องทางชำระเงิน" vertex="1">
+          <mxGeometry height="65" width="110" x="1210" y="6060" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-78" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ชื่อลูกค้า" vertex="1">
+          <mxGeometry height="65" width="110" x="1120" y="6127.5" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-79" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-75" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-70" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1047" y="6100" as="sourcePoint" />
+            <mxPoint x="1040" y="6035" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-80" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-76" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-70" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1107" y="6135" as="sourcePoint" />
+            <mxPoint x="1100" y="6070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-81" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-78" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-70" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1117" y="6170" as="sourcePoint" />
+            <mxPoint x="1110" y="6105" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-82" edge="1" parent="1" source="L13B8iMQt53-_wwcWVAB-77" style="endArrow=none;html=1;rounded=0;" target="L13B8iMQt53-_wwcWVAB-70" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1127" y="6170" as="sourcePoint" />
+            <mxPoint x="1120" y="6105" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-83" parent="1" style="shape=associativeEntity;whiteSpace=wrap;html=1;align=center;" value="จัดการรายการ" vertex="1">
+          <mxGeometry height="80" width="135" x="310" y="5787.5" as="geometry" />
+        </mxCell>
+        <mxCell id="L13B8iMQt53-_wwcWVAB-84" parent="1" style="shape=associativeEntity;whiteSpace=wrap;html=1;align=center;" value="ตรวจสอบ" vertex="1">
+          <mxGeometry height="80" width="135" x="108.74000000000001" y="5920" as="geometry" />
+        </mxCell>
+        <mxCell id="L5BwJsJd-oZ3AW93EPRD-3" edge="1" parent="1" source="xQzHVcw3TM_LOp5AJiY1-3" style="endArrow=none;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="xQzHVcw3TM_LOp5AJiY1-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="140" y="380" as="sourcePoint" />
+            <mxPoint x="250" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L5BwJsJd-oZ3AW93EPRD-4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="300" as="sourcePoint" />
+            <mxPoint x="80" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L5BwJsJd-oZ3AW93EPRD-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="N" vertex="1">
+          <mxGeometry height="30" width="60" x="780" y="5880" as="geometry" />
+        </mxCell>
+        <mxCell id="L5BwJsJd-oZ3AW93EPRD-7" edge="1" parent="1" source="L5BwJsJd-oZ3AW93EPRD-10" style="endArrow=none;html=1;rounded=0;entryX=1.008;entryY=0.383;entryDx=0;entryDy=0;entryPerimeter=0;" target="L13B8iMQt53-_wwcWVAB-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="869.0500000000002" y="5825.51" as="sourcePoint" />
+            <mxPoint x="670" y="6010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L5BwJsJd-oZ3AW93EPRD-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="N" vertex="1">
+          <mxGeometry height="30" width="60" x="620" y="5970" as="geometry" />
+        </mxCell>
+        <mxCell id="L5BwJsJd-oZ3AW93EPRD-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="N" vertex="1">
+          <mxGeometry height="30" width="60" x="930" y="5880" as="geometry" />
+        </mxCell>
+        <mxCell id="L5BwJsJd-oZ3AW93EPRD-10" parent="1" style="shape=associativeEntity;whiteSpace=wrap;html=1;align=center;" value="จัดการคำสั่งซื้อ" vertex="1">
+          <mxGeometry height="80" width="135" x="810" y="5800" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-51" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="428.75" y="6560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ข้อมูลผู้ใช้งาน" vertex="1">
+          <mxGeometry height="60" width="120" x="308.31999999999994" y="6530" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;&lt;b&gt;รหัสผู้ใช้งานและแอดมิน&lt;/b&gt;&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="133.76" x="81.0199999999999" y="6530" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ชื่อผู้ใช้งาน" vertex="1">
+          <mxGeometry height="65" width="110" x="290" y="6370" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="อีเมล&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; text-wrap-mode: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22ellipse%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3B%22%20value%3D%22%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2265%22%20width%3D%22110%22%20x%3D%22114.57%22%20y%3D%226410%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" vertex="1">
+          <mxGeometry height="65" width="110" x="432.0800000000001" y="6390" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="รหัสผ่าน" vertex="1">
+          <mxGeometry height="65" width="110" x="152.07999999999998" y="6420" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="สิทธิ์การใช้งาน" vertex="1">
+          <mxGeometry height="65" width="110" x="450" y="6485" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;ข้อมูลเกม&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="120" x="750" y="6570" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;&lt;b&gt;รหัสเกม&lt;/b&gt;&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="133.76" x="645.0000000000001" y="6382.5" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ชื่อเกม" vertex="1">
+          <mxGeometry height="65" width="110" x="775" y="6350" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="รายละเอียดเกม" vertex="1">
+          <mxGeometry height="65" width="110" x="875" y="6405" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ราคาตั้งต้น" vertex="1">
+          <mxGeometry height="65" width="110" x="925.0000000000002" y="6470" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="หมวดหมู่เกม" vertex="1">
+          <mxGeometry height="65" width="110" x="935" y="6540" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ชื่อไฟล์รูปปกเกม" vertex="1">
+          <mxGeometry height="65" width="110" x="595.0000000000002" y="6442.5" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="รายการสั่งซื้อ" vertex="1">
+          <mxGeometry height="60" width="120" x="305" y="6835" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;&lt;b&gt;เลขที่ใบสั่งซื้อ&lt;/b&gt;&lt;/u&gt;" vertex="1">
+          <mxGeometry height="65" width="110" x="96.23999999999997" y="6740" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-26" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="สถานะการจ่ายเงิน" vertex="1">
+          <mxGeometry height="65" width="110" x="39.16000000000001" y="6895" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-27" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="เลขที่อ้างอิงการโอนเงิน" vertex="1">
+          <mxGeometry height="65" width="125" x="149.16" y="7059.5" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-28" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="สถานะออเดอร์" vertex="1">
+          <mxGeometry height="65" width="110" x="27.07" y="6805" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-29" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="วันที่และเวลาที่สั่งซื้อ" vertex="1">
+          <mxGeometry height="65" width="110" x="262.08" y="6994.5" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ข้อมูลโปรโมชั่น" vertex="1">
+          <mxGeometry height="60" width="120" x="703.44" y="6937.75" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-33" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;u&gt;รหัสโปรโมชั่น&lt;/u&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="65" width="110" x="565" y="6937.75" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-37" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ราคาของเกม ณ วันที่ซื้อ" vertex="1">
+          <mxGeometry height="65" width="110" x="568.44" y="7030" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ข้อมูลสินค้าและคีย์เกม" vertex="1">
+          <mxGeometry height="60" width="120" x="1080" y="6825.000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-41" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;u&gt;รหัสอ้างอิงคีย์&lt;/u&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="65" width="110" x="1055" y="6720.000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-43" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="รหัส CD-Key" vertex="1">
+          <mxGeometry height="65" width="110" x="1180" y="6720.000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-44" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="สถานะคีย์" vertex="1">
+          <mxGeometry height="65" width="110" x="1230" y="6800.000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-48" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="ทำการสั่งซื้อ" vertex="1">
+          <mxGeometry height="80" width="80" x="325" y="6680" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-66" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="DKGdbeHpAk6Os8suu-_B-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-70" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-48" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="355" y="6770" as="sourcePoint" />
+            <mxPoint x="365" y="6590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-72" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-18" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="DKGdbeHpAk6Os8suu-_B-48" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="375" y="6771" as="sourcePoint" />
+            <mxPoint x="377" y="6680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-86" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="310" y="6590" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-88" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="M" vertex="1">
+          <mxGeometry height="30" width="60" x="308.32" y="6805" as="geometry" />
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-122" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-2" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="DKGdbeHpAk6Os8suu-_B-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="610" y="6810" as="sourcePoint" />
+            <mxPoint x="660" y="6760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-123" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-5" style="endArrow=none;html=1;rounded=0;exitX=0.982;exitY=0.71;exitDx=0;exitDy=0;entryX=0.097;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;" target="DKGdbeHpAk6Os8suu-_B-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="310" y="6490" as="sourcePoint" />
+            <mxPoint x="403" y="6490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-124" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="DKGdbeHpAk6Os8suu-_B-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="6460" as="sourcePoint" />
+            <mxPoint x="443" y="6460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-125" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-1" style="endArrow=none;html=1;rounded=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.293;entryY=0.926;entryDx=0;entryDy=0;entryPerimeter=0;" target="DKGdbeHpAk6Os8suu-_B-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="6460" as="sourcePoint" />
+            <mxPoint x="443" y="6460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-126" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DKGdbeHpAk6Os8suu-_B-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="6460" as="sourcePoint" />
+            <mxPoint x="443" y="6460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-128" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-28" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" target="DKGdbeHpAk6Os8suu-_B-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="210" y="6850" as="sourcePoint" />
+            <mxPoint x="303" y="6850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-129" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-26" style="endArrow=none;html=1;rounded=0;exitX=0.965;exitY=0.338;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitPerimeter=0;" target="DKGdbeHpAk6Os8suu-_B-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="6860" as="sourcePoint" />
+            <mxPoint x="283" y="6860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-130" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-19" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="DKGdbeHpAk6Os8suu-_B-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="6860" as="sourcePoint" />
+            <mxPoint x="283" y="6860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-131" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-149" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="DKGdbeHpAk6Os8suu-_B-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="181.96883069463138" y="6986.9858977176755" as="sourcePoint" />
+            <mxPoint x="293" y="6900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-132" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-27" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.183;entryY=0.959;entryDx=0;entryDy=0;entryPerimeter=0;" target="DKGdbeHpAk6Os8suu-_B-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="6940" as="sourcePoint" />
+            <mxPoint x="293" y="6940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-133" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-18" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DKGdbeHpAk6Os8suu-_B-29" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="210" y="6970" as="sourcePoint" />
+            <mxPoint x="303" y="6970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-134" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-33" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="678.5" y="7038.66" as="sourcePoint" />
+            <mxPoint x="771.5" y="7038.66" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-140" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-40" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1440" y="6995.000000000001" as="sourcePoint" />
+            <mxPoint x="1533" y="6995.000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-141" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-40" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-43" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1410" y="7035.000000000001" as="sourcePoint" />
+            <mxPoint x="1503" y="7035.000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-142" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-40" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-41" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1320" y="7015.000000000001" as="sourcePoint" />
+            <mxPoint x="1413" y="7015.000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-143" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-8" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1008.76" y="6690" as="sourcePoint" />
+            <mxPoint x="1101.76" y="6690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-144" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-8" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="938.76" y="6650" as="sourcePoint" />
+            <mxPoint x="1031.76" y="6650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-145" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-8" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="888.76" y="6510" as="sourcePoint" />
+            <mxPoint x="981.76" y="6510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-146" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-8" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="808.76" y="6490" as="sourcePoint" />
+            <mxPoint x="901.76" y="6490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-147" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-9" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="748.76" y="6520" as="sourcePoint" />
+            <mxPoint x="841.76" y="6520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-148" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-15" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="688.76" y="6560" as="sourcePoint" />
+            <mxPoint x="781.76" y="6560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DKGdbeHpAk6Os8suu-_B-149" parent="1" style="ellipse;whiteSpace=wrap;html=1;dashed=1;" value="ยอดเงินรวม" vertex="1">
+          <mxGeometry height="70" width="110" x="86.24" y="6980" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;br&gt;ชื่อโปรโมชั่น&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="110" x="670" y="7085" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="วันเริ่มขาย&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="110" x="870" y="7015" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ราคาขายสุทธิ" vertex="1">
+          <mxGeometry height="65" width="110" x="795" y="7080" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;div&gt;วันสิ้นสุด&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="110" x="890" y="6937.75" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-6" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-32" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-37" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="782" y="7047.25" as="sourcePoint" />
+            <mxPoint x="690" y="7096.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-7" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-32" style="endArrow=none;html=1;rounded=0;" target="vZwc-X2KlfAaAi1ZR62U-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="912" y="7017.25" as="sourcePoint" />
+            <mxPoint x="820" y="7066.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-8" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-32" style="endArrow=none;html=1;rounded=0;" target="vZwc-X2KlfAaAi1ZR62U-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="912" y="7007.25" as="sourcePoint" />
+            <mxPoint x="820" y="7056.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-9" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-32" style="endArrow=none;html=1;rounded=0;" target="vZwc-X2KlfAaAi1ZR62U-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="892" y="7057.25" as="sourcePoint" />
+            <mxPoint x="800" y="7106.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-10" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-32" style="endArrow=none;html=1;rounded=0;" target="vZwc-X2KlfAaAi1ZR62U-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="802" y="7187.25" as="sourcePoint" />
+            <mxPoint x="710" y="7236.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-26" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(10, 10, 10); font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;ผู้จัดจำหน่ายเกม&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="62.5" width="100" x="568.44" y="6507.5" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-27" edge="1" parent="1" source="vZwc-X2KlfAaAi1ZR62U-26" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="973.8" y="6550" as="sourcePoint" />
+            <mxPoint x="914.8" y="6605" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-28" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="ประกอบด้วย" vertex="1">
+          <mxGeometry height="80" width="80" x="715" y="6805" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-29" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-18" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="vZwc-X2KlfAaAi1ZR62U-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="580" y="6870" as="sourcePoint" />
+            <mxPoint x="662" y="6912" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-30" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-8" style="endArrow=none;html=1;rounded=0;" target="vZwc-X2KlfAaAi1ZR62U-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="910" y="6890" as="sourcePoint" />
+            <mxPoint x="1245" y="6890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-31" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;" value="จัดเก็บคีย์" vertex="1">
+          <mxGeometry height="80" width="80" x="950" y="6685" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-32" edge="1" parent="1" source="DKGdbeHpAk6Os8suu-_B-8" style="endArrow=none;html=1;rounded=0;" target="vZwc-X2KlfAaAi1ZR62U-31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="904" y="6700" as="sourcePoint" />
+            <mxPoint x="961.7976699601827" y="6698.202330039818" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-33" edge="1" parent="1" source="vZwc-X2KlfAaAi1ZR62U-31" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-40" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1130" y="6850" as="sourcePoint" />
+            <mxPoint x="1233" y="6893" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-34" edge="1" parent="1" source="vZwc-X2KlfAaAi1ZR62U-28" style="endArrow=none;html=1;rounded=0;" target="DKGdbeHpAk6Os8suu-_B-40" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="939" y="6900" as="sourcePoint" />
+            <mxPoint x="930" y="7018" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-37" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="860" y="6620" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-38" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="M" vertex="1">
+          <mxGeometry height="30" width="60" x="1035" y="6800" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-39" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="410" y="6825" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-40" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="M" vertex="1">
+          <mxGeometry height="30" width="60" x="675" y="6817.5" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-41" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="740" y="6630" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-42" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="M" vertex="1">
+          <mxGeometry height="30" width="60" x="715" y="6785" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-43" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="765" y="6852.5" as="geometry" />
+        </mxCell>
+        <mxCell id="vZwc-X2KlfAaAi1ZR62U-44" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="1030" y="6852.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
